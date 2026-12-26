@@ -1,10 +1,36 @@
 {
   "game": "power655",
-  "updated_at": "2026-12-25T13:22:19.592387+00:00",
-  "latest_draw": "2026-12-22",
+  "updated_at": "2026-12-26T13:16:23.755491+00:00",
+  "latest_draw": "2026-12-26",
   "source": "https://raw.githubusercontent.com/vietvudanh/vietlott-data/main/data/power655.jsonl",
   "source_name": "vietvudanh/vietlott-data (MIT)",
   "draws": [
+    {
+      "id": "01442",
+      "date": "2026-12-26",
+      "numbers": [
+        7,
+        20,
+        21,
+        44,
+        45,
+        51
+      ],
+      "bonus": 46
+    },
+    {
+      "id": "01441",
+      "date": "2026-12-24",
+      "numbers": [
+        4,
+        7,
+        14,
+        19,
+        21,
+        45
+      ],
+      "bonus": 18
+    },
     {
       "id": "01440",
       "date": "2026-12-22",
@@ -485,19 +511,6 @@
         36
       ],
       "bonus": 11
-    },
-    {
-      "id": "01403",
-      "date": "2026-09-26",
-      "numbers": [
-        14,
-        18,
-        21,
-        38,
-        48,
-        52
-      ],
-      "bonus": 49
     }
   ]
 }
