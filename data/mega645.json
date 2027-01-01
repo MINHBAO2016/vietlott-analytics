@@ -1,10 +1,22 @@
 {
   "game": "mega645",
-  "updated_at": "2026-12-31T13:27:20.566688+00:00",
-  "latest_draw": "2026-12-30",
+  "updated_at": "2027-01-01T13:26:16.209335+00:00",
+  "latest_draw": "2027-01-01",
   "source": "https://raw.githubusercontent.com/vietvudanh/vietlott-data/main/data/power645.jsonl",
   "source_name": "vietvudanh/vietlott-data (MIT)",
   "draws": [
+    {
+      "id": "01609",
+      "date": "2027-01-01",
+      "numbers": [
+        1,
+        3,
+        8,
+        16,
+        19,
+        34
+      ]
+    },
     {
       "id": "01608",
       "date": "2026-12-30",
@@ -459,18 +471,6 @@
         37,
         40,
         45
-      ]
-    },
-    {
-      "id": "01570",
-      "date": "2026-10-02",
-      "numbers": [
-        1,
-        6,
-        20,
-        27,
-        31,
-        41
       ]
     }
   ]
